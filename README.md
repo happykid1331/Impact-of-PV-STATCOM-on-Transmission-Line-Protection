@@ -78,12 +78,18 @@ The distance protection algorithm consists of:
 🛠️ Tools & Technologies
 
   PSCAD/EMTDC
+  
   Power System Protection
+  
   FACTS Devices (STATCOM)
+  
   FFT & Sequence Component Analysis
+  
   Distance Relay (Mho Characteristic)
   
+  
 📚 Reference
+
   This project is based on an IEEE-style research study on PV-STATCOM and transmission line protection.
 
 
