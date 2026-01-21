@@ -8,19 +8,23 @@ The study is implemented on a modified IEEE 9-bus power system and analyzed thro
 
   Test System: Modified IEEE 9-Bus Network
   PV Integration: 80 MW PV plant connected at Bus-5
+  
   Operating Modes:
     P-Mode: PV delivers active power to the grid
     Q-Mode: PV operates as STATCOM, providing reactive power support
+    
   Protection Scheme: Distance relay with Mho characteristic
 The PV inverter operates in a dual-function mode, supplying active power during daytime and switching to reactive power compensation during low or zero irradiance conditions.
 
 🛡️ Protection Scheme Implemented
 
 The distance protection algorithm consists of:
+
 1. Signal Processing Module
      FFT-based extraction of fundamental voltage and current components
      Positive, negative, and zero-sequence component calculation
-2. Distance Relay Logic
+   
+3. Distance Relay Logic
      Impedance (R–X) calculation using phase and sequence quantities
      Zone-based fault detection (Zone-1, Zone-2, Zone-3) using Mho relay characteristics
      Trip signal generation when impedance enters the protection zone
